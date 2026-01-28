@@ -1,0 +1,259 @@
+#parent{
+    position: absolute;
+    background-color: rgb(228, 240, 250);
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    
+}
+
+#head{
+    position: absolute;
+    width: 100%;
+    background-color: rgb(6, 66, 151);
+    height: 15%;
+}
+.one{
+    color: white;
+    position: absolute;
+    margin-left: 5%;
+    font-size: 47px;
+    font-family: 'Gill Sans';
+    margin-top: 1%;
+}
+.two{
+    position: absolute;
+    color: white;
+    margin-left: 65%;
+    font-size: 12px;
+}
+.three{
+    position: absolute;
+    margin-left: 65%;
+    margin-top: 2.8%;
+    width: 12%;
+    background-color: rgb(248, 248, 155);
+    border: 1px solid black;
+    outline: none;
+}
+.four{
+    position: absolute;
+    margin-left: 80%;
+    margin-top: 2.8%;
+    width: 12%;
+
+    background-color: rgb(248, 248, 155);
+    border: 1px solid black;
+    outline: none;
+}
+.five{
+     position: absolute;
+    color: white;
+    margin-left: 80%;
+    font-size: 12px;
+}
+.six{
+    position: absolute;
+    background-color: rgb(6, 66, 151);
+    color: white;
+    margin-left: 93%;
+    margin-top: 2.8% ;
+    border: 1px solid rgb(5, 45, 101) ;
+}
+.seven{
+    position: absolute;
+    margin-left: 80%;
+    color: rgba(255, 255, 255, 0.736);
+    margin-top: 4.5%;
+    text-decoration: none;
+    font-size: 12px;
+}
+#form{
+    position: absolute;
+    margin-left: 50%;
+    width: 50%;
+    height: 84.5%;
+    margin-top: 7%;
+}
+.eight{
+    position: absolute;
+    margin-left: 25%;
+    font-size:32px ;
+    font-family:Arial, Helvetica, sans-serif ;
+}
+.nine{
+    position: absolute;
+    margin-left: 25%;
+    margin-top: 11%;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.ten{
+    position: absolute;
+    margin-left: 25%;
+    margin-top: 18%;
+    padding: 6px;
+    background-color: rgba(255, 255, 255, 0.041);
+    border-radius: 5px;
+    border: 1px solid grey;
+    outline: none;
+
+}
+.eleven{
+    position: absolute;
+    margin-left: 54%;
+    margin-top: 18%;
+     padding: 6px;
+    background-color: rgba(255, 255, 255, 0.041);
+    border-radius: 5px;
+    border: 1px solid grey;
+    outline: none;
+}
+.twelve{
+    position: absolute;
+    margin-left: 25%;
+    margin-top: 24%;
+     padding: 6px;
+    background-color: rgba(255, 255, 255, 0.041);
+    border-radius: 5px;
+    border: 1px solid grey;
+    outline: none;
+    width: 55%;
+}
+.thirteen{
+    position: absolute;
+    margin-left: 25%;
+    margin-top: 30%;
+     padding: 6px;
+    background-color: rgba(255, 255, 255, 0.041);
+    border-radius: 5px;
+    border: 1px solid grey;
+    outline: none;
+    width: 55%;
+}
+.fourteen{
+    position: absolute;
+    color: black;
+    margin-left: 25%;
+    margin-top: 38%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+.fifteen{
+    position: absolute;
+    margin-left: 25%;
+    margin-top: 41%;
+    padding: 4px;
+    width: 8%;
+    outline: none;
+    border: 1px solid grey;
+    
+}
+.sixteen{
+    position: absolute;
+    margin-left: 32.8%;
+    margin-top: 41%;
+    padding: 4px;
+    width: 70px;
+    outline: none;
+
+}
+.seventeen{
+    position: absolute;
+    margin-left: 43.5%;
+    margin-top: 41%;
+    padding: 4px;
+    width: 10%;
+    outline: none;
+}
+.eighteen{
+    position: absolute;
+    margin-left: 55%;
+    margin-top: 41%;
+    color: blue;
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.nineteen{
+    position: absolute;
+    margin-left: 25%;
+    margin-top: 48%;
+}
+.twenty{
+    position: absolute;
+    margin-left: 39%;
+    margin-top: 48%;
+}.oneone{
+    position: absolute;
+    margin-left: 28%;
+    margin-top: 48%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+.onetwo{
+    position: absolute;
+    margin-left: 42%;
+    margin-top: 48%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+.onethree{
+    position: absolute;
+    margin-left: 25%;
+    margin-top: 53%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+.onefour{
+    position: absolute;
+    color: white;
+    background-color: rgb(87, 128, 26);
+    border-style: solid;
+    margin-top: 64%;
+    width: 25%;
+    margin-left: 25%;
+    padding: 7px;
+    border-radius: 5px;
+    border-color: rgb(70, 104, 20);
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+}
+.onefive{
+    position: absolute;
+    margin-top: 73%;
+    margin-left: 25%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.onesix{
+    position: absolute;
+    margin-left: 13%;
+    margin-top: 9%;
+}
+.oneseven{
+    position: absolute;
+    margin-left: 15%;
+    margin-top: 5%;
+    font-size: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(101, 101, 234);
+}
+.oneeight{
+    position: absolute;
+    margin-left: 16%;
+    margin-top: 17%;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#forms{
+    display: flex;
+    flex-wrap: wrap;
+   
+}
+.see{
+    background-color: rgba(89, 23, 170, 0);
+}
+
